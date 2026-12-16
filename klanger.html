@@ -210,6 +210,8 @@
                                      data:
                                      https://*.tumblr.com
                                      https://*.wp.com;
+                        media-src   'self'
+                                     https://*.media.tumblr.com;
                         script-src  'self'
                                     'unsafe-inline'
                                     'unsafe-eval'
@@ -1670,6 +1672,13 @@ checkAndRedirectFor404();
 </script>
 
 
+<script>
+    document.querySelectorAll('article video').forEach(video => {
+        video.loop = true;
+    });
+</script>
+
+
 </body>
 </html>
 
@@ -1697,5 +1706,3 @@ checkAndRedirectFor404();
        garden, wrapped in his blanket.  We’re all under same roof.
        We’ll always miss you, and we’ll always love you, Baby Boy.
                                                                              -->
-
-
